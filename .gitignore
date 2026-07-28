@@ -1,0 +1,34 @@
+# 1. Ignore specific local environment files (secrets)
+.env
+.env.local
+credentials.json
+
+# 2. Ignore third-party dependency directories
+node_modules/
+/vendor/
+.venv/
+env/
+
+# 3. Ignore build outputs and compiled code
+/dist/
+/build/
+*.out
+*.exe
+*.class
+*.pyc
+
+# 4. Ignore log files and runtime diagnostics
+*.log
+npm-debug.log*
+.pytest_cache/
+
+# 5. Ignore system-specific files junk
+.DS_Store
+Thumbs.db
+
+# 6. Ignore personal IDE / text editor configurations
+.vscode/
+.idea/
+*.swp
+
+/plan
